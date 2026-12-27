@@ -4,6 +4,20 @@ A distributed ticket-booking system for managing events, reserving seats, and se
 
 **Stack:** Java 21, Spring Boot 4.2, Spring Cloud 2026, Cassandra 5, Kafka, Debezium, Logstash, Elasticsearch 9, Kibana 9, Docker Compose
 
+
+
+## Architecture
+
+### Overview
+
+![Overview of the gateway, services and databases](docs/1-overview.jpeg)
+
+### Detailed view
+
+![Architecture with Eureka, seat cache and CDC pipeline](docs/2-detailed-architecture.jpeg)
+
+> The seat hold shown here is still in progress.
+
 ## System at a glance
 
 ```mermaid
